@@ -1,5 +1,5 @@
 {
-  "updated": "29-Nov-2026 21:56 IST",
+  "updated": "30-Nov-2026 04:17 IST",
   "rows": [
     {
       "sno": 1,
@@ -420,7 +420,7 @@
       "name": "TECHM",
       "cmp": 906.95,
       "weekly_buy": 749.0,
-      "weekly_sell": null,
+      "weekly_sell": 919.0,
       "daily_buy": 849.25,
       "daily_sell": 930.0
     },
