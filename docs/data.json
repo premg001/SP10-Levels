@@ -1,5 +1,5 @@
 {
-  "updated": "08-Dec-2026 22:29 IST",
+  "updated": "09-Dec-2026 07:55 IST",
   "rows": [
     {
       "sno": 1,
@@ -31,7 +31,7 @@
     {
       "sno": 4,
       "name": "ASIANPAINT",
-      "cmp": 2599.6,
+      "cmp": 2553.0,
       "weekly_buy": 2217.1,
       "weekly_sell": 2665.5,
       "daily_buy": 2512.7,
@@ -58,7 +58,7 @@
     {
       "sno": 7,
       "name": "BAJFINANCE",
-      "cmp": 1080.5,
+      "cmp": 1087.9,
       "weekly_buy": 899.15,
       "weekly_sell": 1148.0,
       "daily_buy": 899.15,
@@ -130,7 +130,7 @@
     {
       "sno": 15,
       "name": "DRREDDY",
-      "cmp": 1446.8,
+      "cmp": 1437.0,
       "weekly_buy": 1167.2,
       "weekly_sell": null,
       "daily_buy": 1348.2,
@@ -139,7 +139,7 @@
     {
       "sno": 16,
       "name": "EICHERMOT",
-      "cmp": 8246.0,
+      "cmp": 8110.0,
       "weekly_buy": 6767.5,
       "weekly_sell": 8360.0,
       "daily_buy": 7890.5,
@@ -193,10 +193,10 @@
     {
       "sno": 22,
       "name": "HEROMOTOCO",
-      "cmp": 5575.0,
+      "cmp": 5415.0,
       "weekly_buy": 4825.0,
       "weekly_sell": 5848.0,
-      "daily_buy": 5285.0,
+      "daily_buy": 5233.5,
       "daily_sell": 5848.0
     },
     {
@@ -220,10 +220,10 @@
     {
       "sno": 25,
       "name": "ICICIBANK",
-      "cmp": 1666.5,
+      "cmp": 1652.2,
       "weekly_buy": 1291.0,
       "weekly_sell": null,
-      "daily_buy": 1630.7,
+      "daily_buy": 1585.5,
       "daily_sell": 1668.8
     },
     {
@@ -292,7 +292,7 @@
     {
       "sno": 33,
       "name": "MARUTI",
-      "cmp": 13625.0,
+      "cmp": 13591.0,
       "weekly_buy": 11059.45,
       "weekly_sell": 14333.0,
       "daily_buy": 13340.0,
@@ -373,10 +373,10 @@
     {
       "sno": 42,
       "name": "SUNPHARMA",
-      "cmp": 1920.0,
+      "cmp": 1915.0,
       "weekly_buy": 1851.5,
       "weekly_sell": 1943.9,
-      "daily_buy": 1872.4,
+      "daily_buy": 1856.8,
       "daily_sell": 1970.0
     },
     {
@@ -436,7 +436,7 @@
     {
       "sno": 49,
       "name": "TRENT",
-      "cmp": 3302.0,
+      "cmp": 3321.1,
       "weekly_buy": 2545.8,
       "weekly_sell": 3399.7,
       "daily_buy": 3286.1,
@@ -445,7 +445,7 @@
     {
       "sno": 50,
       "name": "ULTRACEMCO",
-      "cmp": 12307.0,
+      "cmp": 12070.0,
       "weekly_buy": 10426.0,
       "weekly_sell": 12988.0,
       "daily_buy": 10967.0,
