@@ -1,5 +1,5 @@
 {
-  "updated": "19-Dec-2026 08:11 IST",
+  "updated": "19-Dec-2026 14:07 IST",
   "rows": [
     {
       "sno": 1,
@@ -22,7 +22,7 @@
     {
       "sno": 3,
       "name": "APOLLOHOSP",
-      "cmp": 9575.5,
+      "cmp": 9628.0,
       "weekly_buy": 7465.0,
       "weekly_sell": null,
       "daily_buy": 9258.0,
@@ -67,7 +67,7 @@
     {
       "sno": 8,
       "name": "BAJAJFINSV",
-      "cmp": 1855.0,
+      "cmp": 1860.1,
       "weekly_buy": 1640.5,
       "weekly_sell": 1990.0,
       "daily_buy": 1815.7,
@@ -103,7 +103,7 @@
     {
       "sno": 12,
       "name": "BRITANNIA",
-      "cmp": 4880.0,
+      "cmp": 4898.2,
       "weekly_buy": 4506.0,
       "weekly_sell": 5098.3,
       "daily_buy": 4850.0,
@@ -130,16 +130,16 @@
     {
       "sno": 15,
       "name": "DRREDDY",
-      "cmp": 1395.1,
+      "cmp": 1385.7,
       "weekly_buy": 1348.2,
       "weekly_sell": 1405.9,
-      "daily_buy": 1348.2,
+      "daily_buy": 1353.4,
       "daily_sell": 1452.3
     },
     {
       "sno": 16,
       "name": "EICHERMOT",
-      "cmp": 8356.0,
+      "cmp": 8411.0,
       "weekly_buy": 6767.5,
       "weekly_sell": null,
       "daily_buy": 8040.0,
@@ -256,19 +256,19 @@
     {
       "sno": 29,
       "name": "JSWSTEEL",
-      "cmp": 1312.4,
+      "cmp": 1325.4,
       "weekly_buy": 1283.5,
       "weekly_sell": 1370.0,
       "daily_buy": 1295.1,
-      "daily_sell": 1360.6
+      "daily_sell": 1328.0
     },
     {
       "sno": 30,
       "name": "KOTAKBANK",
-      "cmp": 518.9,
+      "cmp": 520.85,
       "weekly_buy": 394.7,
       "weekly_sell": 537.05,
-      "daily_buy": 504.5,
+      "daily_buy": 512.9,
       "daily_sell": 525.6
     },
     {
@@ -301,7 +301,7 @@
     {
       "sno": 34,
       "name": "NESTLEIND",
-      "cmp": 1302.0,
+      "cmp": 1318.1,
       "weekly_buy": 1159.4,
       "weekly_sell": 1365.0,
       "daily_buy": 1276.5,
@@ -346,7 +346,7 @@
     {
       "sno": 39,
       "name": "SBILIFE",
-      "cmp": 1812.5,
+      "cmp": 1809.7,
       "weekly_buy": 1607.7,
       "weekly_sell": 1906.9,
       "daily_buy": 1772.0,
@@ -454,7 +454,7 @@
     {
       "sno": 51,
       "name": "WIPRO",
-      "cmp": 187.7,
+      "cmp": 186.8,
       "weekly_buy": 180.25,
       "weekly_sell": 202.0,
       "daily_buy": 182.25,
